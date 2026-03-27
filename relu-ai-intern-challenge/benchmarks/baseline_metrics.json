@@ -1,0 +1,6 @@
+{
+  "model": "MobileNetV2-Baseline-Improved",
+  "accuracy": 84.39,
+  "avg_latency_ms": 19.61,
+  "model_size_mb": 9.19
+}

@@ -1,0 +1,5 @@
+Metric,Baseline,Quantized (INT8),Pruned (30%)
+Model,MobileNetV2-Baseline-Improved,MobileNetV2-INT8-Quantized,MobileNetV2-Pruned-30pct
+Accuracy (%),84.39,84.4,77.39
+Latency (ms),19.61,15.04,15.76
+Size (MB),9.19,9.15,9.19

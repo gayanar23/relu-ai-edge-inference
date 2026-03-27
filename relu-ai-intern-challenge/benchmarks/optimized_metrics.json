@@ -1,0 +1,14 @@
+{
+  "quantized": {
+    "model": "MobileNetV2-INT8-Quantized",
+    "accuracy": 84.4,
+    "avg_latency_ms": 15.04,
+    "model_size_mb": 9.15
+  },
+  "pruned": {
+    "model": "MobileNetV2-Pruned-30pct",
+    "accuracy": 77.39,
+    "avg_latency_ms": 15.76,
+    "model_size_mb": 9.19
+  }
+}
